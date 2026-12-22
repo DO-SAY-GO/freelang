@@ -2,7 +2,7 @@
 
 After a brief period as an open-source project, Freelang is now closed source.
 
-Freelang is a proprietary, special-purpose compiler and language from DOSAYGO. It is in private beta. [Reserve early access to the Builder's Kit](https://freelang.dev/go/gh-freelang-readme?to=pricing).
+Freelang is a proprietary, special-purpose compiler and language from DOSAYGO. The Builder's Kit is on sale: $149 one-time for one developer, $499 one-time for a team of five. [Buy the compiler](https://freelang.dev/go/gh-freelang-readme?to=pricing), or [read how to install it](https://freelang.dev/install/) first.
 
 The source code is not publicly available.
 
